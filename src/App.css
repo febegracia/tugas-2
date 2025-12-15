@@ -1,0 +1,75 @@
+/* src/App.css */
+
+/* Gaya dasar yang biasanya ada di App.css, Anda bisa tambahkan ini */
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Gaya untuk judul utama */
+.App h1 {
+    color: #1C352D; /* Warna hijau tua untuk judul utama */
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- Styling ProductCard (Hijau Tua Elegan) --- */
+
+.product-card {
+    /* Latar belakang hijau tua elegan */
+    background-color: #1C352D; 
+    color: #F8F8F8; /* Warna teks terang */
+    border: 1px solid #A6B28B; 
+    padding: 20px;
+    margin: 15px;
+    width: 250px; /* Ukuran kartu yang lebih spesifik */
+    min-height: 180px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Bayangan untuk kesan elegan */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Efek hover */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7);
+}
+
+.product-header {
+    width: 100%;
+}
+
+.product-header h3 {
+    color: #A6B28B; /* Judul dengan warna hijau muda */
+    border-bottom: 2px solid #A6B28B;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.product-details {
+    width: 100%;
+}
+
+.product-details p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #cccccc;
+}
+
+.available-label {
+    display: inline-block;
+    background-color: #A6B28B; 
+    color: #1C352D; /* Teks hijau tua di atas background hijau muda */
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-top: 15px;
+}
